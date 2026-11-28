@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+utcp
+utcp-http
+google-genai
+openai
+
